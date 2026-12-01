@@ -54,3 +54,4 @@ minimumReleaseAgeExclude:
   - '@oxlint/binding-win32-x64-msvc@1.94.0 || 1.96.0'
   - oxfmt@0.79.0 || 0.81.0
   - oxlint@1.94.0 || 1.96.0
+  - tailwind-merge@3.7.2
