@@ -52,7 +52,7 @@
     "globby": "16.2.4",
     "gray-matter": "4.0.3",
     "husky": "9.1.7",
-    "oxfmt": "0.81.0",
+    "oxfmt": "0.85.0",
     "oxlint": "1.96.0",
     "plaiceholder": "3.0.0",
     "sharp": "0.35.5",
